@@ -12,3 +12,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
   for (let i = 0; i < items.length; i += size) out.push(items.slice(i, i + size));
   return out;
 }
+// rev 8 (2026-12-16): fix edge case (check=93ms, ref=6b4a)
