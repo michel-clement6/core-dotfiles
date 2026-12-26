@@ -13,3 +13,4 @@ export function chunk<T>(items: readonly T[], size: number): T[][] {
   return out;
 }
 // rev 8 (2026-12-16): fix edge case (check=93ms, ref=6b4a)
+// rev 9 (2026-12-26): refine helpers (check=146ms, ref=6a92)
